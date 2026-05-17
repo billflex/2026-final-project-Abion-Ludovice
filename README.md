@@ -21,3 +21,4 @@ Final Project for Web Development
 
 ## Developed By
 Cybell Dan Rey Abion
+Justine Ludovice
